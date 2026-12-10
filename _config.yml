@@ -1,0 +1,9 @@
+url: "https://aklesiam.github.io"
+baseurl: ""  # Leave empty for user sites, "/repo-name" for project sites
+
+theme: jekyll-theme-hacker
+title: "What the Data Says Your Next Job Will Be"
+author:
+  name: "Jessica Vivar, Aklesia Maereg, Issaram Laouan"
+  class: "SI 649: Information Visualization"
+  
